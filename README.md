@@ -1,0 +1,1 @@
+The Sante-Price Index is a Kotlin-based Android application designed to help rural vendors and micro-entrepreneurs move from intuition to data-driven pricing. It allows users to calculate real net profit by factoring in overheads like transportation and wastage, while integrating live Mandi market data and a high-visibility "Digital Slate" for outdoor customer interactions.
